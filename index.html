@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SV3A Solutions | Lead Generation Network</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/4e5f1f3a9f.js" crossorigin="anonymous"></script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Poppins;background:#0f0f1b;color:#fff}
+section{padding:100px 10%}
+h1,h2,h3{font-weight:700}
+p{color:#cbd5e1}
+.btn{padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;display:inline-block;margin:10px 10px 0 0;transition:.3s}
+.primary{background:#7c3aed;color:#fff}
+.secondary{background:#1e293b;color:#fff;border:1px solid #7c3aed}
+.btn:hover{transform:translateY(-3px)}
+
+header{position:fixed;width:100%;background:#0f0f1b;padding:15px 10%;display:flex;justify-content:space-between;align-items:center;z-index:1000;border-bottom:1px solid #1f1f2e}
+.logo{font-size:22px;font-weight:700}
+.logo small{display:block;font-size:12px;color:#7c3aed}
+.menu{font-size:24px;cursor:pointer}
+.nav{position:fixed;right:-300px;top:0;height:100%;width:250px;background:#111827;padding:80px 20px;transition:.4s}
+.nav a{display:block;margin:20px 0;color:#fff;text-decoration:none}
+.nav.active{right:0}
+
+.hero{padding-top:180px}
+.highlight-purple{color:#7c3aed}
+.stats-small span{display:inline-block;margin-right:20px;font-size:13px}
+.tick{margin-right:6px}
+
+.dashboard,.metrics,.industries{background:#111827;border-radius:15px;padding:40px;margin-top:40px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-top:30px}
+.metric-box{text-align:center}
+
+.flip-card{background:transparent;perspective:1000px}
+.flip-inner{position:relative;width:100%;height:220px;text-align:center;transition:transform 0.6s;transform-style:preserve-3d;cursor:pointer}
+.flip-card.flipped .flip-inner{transform:rotateY(180deg)}
+.flip-front,.flip-back{position:absolute;width:100%;height:100%;backface-visibility:hidden;border-radius:12px;padding:20px;display:flex;flex-direction:column;justify-content:center}
+.flip-front{background:#1f2937}
+.flip-back{background:#7c3aed;transform:rotateY(180deg)}
+
+.faq-item{margin-bottom:15px;border-bottom:1px solid #333;padding-bottom:10px;cursor:pointer}
+.faq-answer{display:none;font-size:14px;margin-top:8px}
+
+input,textarea{width:100%;padding:12px;margin-bottom:15px;border-radius:6px;border:none}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:15px;border-radius:50%;font-size:22px}
+
+footer{text-align:center;padding:30px;background:#0b0b14;margin-top:50px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">SV3A <small>Lead Generation Network</small></div>
+<div class="menu" onclick="toggleMenu()">☰</div>
+</header>
+
+<div class="nav" id="nav">
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#faq">FAQ</a>
+<a href="#contact">Contact</a>
+<a href="#contact">Sign In</a>
+<a href="#contact"><strong>Get Started Free</strong></a>
+</div>
+
+<section class="hero" id="home">
+<h2 style="color:#7c3aed">Generating <span id="leadCounter">0</span>+ Verified Leads Per Month</h2>
+
+<h1>Elevate Your Business With <span style="color:#fff">Premium Lead Generation</span></h1>
+
+<p style="font-size:14px;margin-top:15px">
+Partner up with industry leaders who deliver verified, high-intent leads across insurance, finance and home services.
+No contracts. No setup fees. Just results.
+</p>
+
+<div class="stats-small" style="margin-top:15px">
+<span style="color:#22c55e">✔ 500+ Partners</span>
+<span style="color:#3b82f6">✔ 98.5% Uptime</span>
+<span style="color:#ec4899">✔ 24/7 Support</span>
+</div>
+
+<a href="#contact" class="btn primary">Start Generating Leads</a>
+<a href="#services" class="btn secondary">View Our Services</a>
+</section>
+
+<section class="dashboard">
+<h3>Live Performance Dashboard</h3>
+<p style="font-size:13px">Real-time metrics from our platform</p>
+<div class="grid">
+<div class="metric-box"><h2 class="count" data-target="12000">0</h2><p>Leads This Month</p></div>
+<div class="metric-box"><h2 class="count" data-target="94">0</h2><p>Quality Score</p></div>
+<div class="metric-box"><h2 class="count" data-target="23">0</h2><p>Avg Response (s)</p></div>
+<div class="metric-box"><h2 class="count" data-target="98">0</h2><p>Client Satisfaction</p></div>
+</div>
+<a href="#contact" class="btn primary" style="margin-top:20px">Get Your Dashboard</a>
+</section>
+
+<section class="metrics">
+<h3>Proven Performance Metrics</h3>
+<p style="font-size:13px">Live data showcasing the quality and scale of our premium lead generation network</p>
+<div class="grid">
+<div class="metric-box" style="color:#22c55e"><h2 class="count" data-target="52000">0</h2><p>Verified Leads (+18%)</p></div>
+<div class="metric-box" style="color:#3b82f6"><h2 class="count" data-target="94">0</h2><p>Avg Conversion Rate</p></div>
+<div class="metric-box" style="color:#a855f7"><h2 class="count" data-target="23">0</h2><p>Avg Response Time</p></div>
+<div class="metric-box" style="color:#facc15"><h2 class="count" data-target="98">0</h2><p>Client Satisfaction</p></div>
+</div>
+</section>
+
+<section>
+<h3>500+ Active Business Partners | 14 Specialized Verticals | $25M+ Client Revenue Generated</h3>
+</section>
+
+<section id="services" class="industries">
+<h2>Industries We Serve</h2>
+<p>We work with businesses across 50+ verticals. Our expert team creates custom lead generation solutions tailored to your industry.</p>
+
+<div class="grid">
+<div class="flip-card" onclick="flip(this)">
+<div class="flip-inner">
+<div class="flip-front"><h3 style="color:#3b82f6">Insurance</h3></div>
+<div class="flip-back"><p>Auto, health, life and property insurance leads with verified intent and immediate need.</p></div>
+</div>
+</div>
+
+<div class="flip-card" onclick="flip(this)">
+<div class="flip-inner">
+<div class="flip-front"><h3 style="color:#22c55e">Financial Services</h3></div>
+<div class="flip-back"><p>Loans, mortgages, credit services and investment leads from qualified prospects.</p></div>
+</div>
+</div>
+
+<div class="flip-card" onclick="flip(this)">
+<div class="flip-inner">
+<div class="flip-front"><h3 style="color:#a855f7">Home Services</h3></div>
+<div class="flip-back"><p>Solar, roofing, HVAC and home improvement leads from homeowners ready to buy.</p></div>
+</div>
+</div>
+</div>
+
+<a href="#contact" class="btn secondary" style="margin-top:30px">Discuss Your Industry</a>
+</section>
+
+<section id="faq">
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item" onclick="toggleFAQ(this)">
+<h4>How are leads verified?</h4>
+<div class="faq-answer">All leads pass through multi-step verification including intent validation and contact authentication.</div>
+</div>
+
+<div class="faq-item" onclick="toggleFAQ(this)">
+<h4>Do you require long-term contracts?</h4>
+<div class="faq-answer">No. We operate on performance-driven partnerships with no setup fees.</div>
+</div>
+
+<div class="faq-item" onclick="toggleFAQ(this)">
+<h4>How fast can we start?</h4>
+<div class="faq-answer">Campaigns typically launch within 3–5 business days after onboarding.</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Ready to Start Generating Quality Leads? Let's Get in Touch</h2>
+
+<form action="mailto:vineet26g1@gmail.com" method="post" enctype="text/plain">
+<input type="text" placeholder="Personal Name" required>
+<input type="text" placeholder="Company Name" required>
+<textarea placeholder="Message" required></textarea>
+<button class="btn primary">Submit</button>
+</form>
+</section>
+
+<a href="https://wa.me/918240379471" class="whatsapp">💬</a>
+
+<footer>
+© 2026 SV3A Solutions – Lead Generation Network
+</footer>
+
+<script>
+function toggleMenu(){document.getElementById("nav").classList.toggle("active")}
+function flip(card){card.classList.toggle("flipped")}
+function toggleFAQ(el){let ans=el.querySelector(".faq-answer");ans.style.display=ans.style.display==="block"?"none":"block"}
+
+function animateCounter(id,target,speed){
+let obj=document.getElementById(id);let count=0;
+let interval=setInterval(()=>{
+count+=Math.ceil(target/100);
+if(count>=target){count=target;clearInterval(interval)}
+obj.innerText=count;
+},speed)
+}
+animateCounter("leadCounter",50000,20)
+
+document.querySelectorAll(".count").forEach(el=>{
+let target=+el.getAttribute("data-target");
+let count=0;
+let interval=setInterval(()=>{
+count+=Math.ceil(target/80);
+if(count>=target){count=target;clearInterval(interval)}
+el.innerText=count
+},20)
+})
+</script>
+
+</body>
+</html>
